@@ -197,6 +197,13 @@ gcc  a.out lib.o -o out.exe
 ## معمارية المعالج x86
 <p dir="rtl">
 
+
+  <p align="center">
+  <a href="https://ibb.co/mV0Bj9fS">
+    <img src="https://i.ibb.co/pBQP7fYn/Gemini-Generated-Image-da3ccbd6ed655188.jpg" alt="Gemini-Generated-Image-da3ccbd6ed655188" width="600" border="0">
+  </a>
+</p>
+
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                        معالج x86 - 32 بت                                  │
