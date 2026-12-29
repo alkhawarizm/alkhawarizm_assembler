@@ -1,7 +1,11 @@
 # مجمع الخوارزمي : تحدث مع المعالج مباشرة بالعربية
 ### أول   لغة تجميع عربية ... وأيضا مكتوب بلغة برمجة عربية
 ---
-
+<p align="center">
+  <a href="https://ibb.co/tpyNqTpG">
+    <img src="https://i.ibb.co/4RBD8nRq/Gemini-Generated-Image-c1033a13b6c4e1ec.jpg" alt="Gemini-Generated-Image-c1033a13b6c4e1ec" width="600" border="0">
+  </a>
+</p>
 
 ## نبذة عن المشروع
 هذا المشروع هو أول مجمّع (Assembler) باللغة العربية. وهو أيضا مكتوب بالكامل بلغة البرمجة الخوارزم. 
